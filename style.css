@@ -1,0 +1,115 @@
+style
+    body{
+        padding: 0;
+        margin: 0;
+    }
+        
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(110, 106, 106);
+}
+header nav{
+    display: flex;
+    gap: 50px;
+}
+header nav a{
+    text-decoration:none;
+    color: white;
+}
+.order-btn{
+    background-color: green;
+    color: white;
+    border-color:rgb(0, 255, 106);
+    border-radius: 20%;
+    font-size: 1.4rem;
+}
+.open-for {
+    background-color: rgb(17, 66, 28);
+    color: rgb(9, 230, 193);
+    border-color: rgb(231, 60, 60);
+    border-radius: 30%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+p {
+    color: green;
+    font-size:20px;
+    background:rgb(250, 247, 247);
+    color: h3 red
+}
+.awesome {
+    font-size: 12px;
+}
+
+
+.great {
+    color: maroon;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* input[type=search] {
+    width: 100px;
+    border-color: rgb(82, 75, 55);
+    border-radius: 15%;
+    border-width: 0.3cap;
+    height:2.5cap;
+} */
+/*log in */
+.container {
+    background-color: rgb(107, 155, 187);
+    width: 300px;
+    height: 400px;
+    margin: auto;
+    padding: 2% 4%;
+    border-radius: 6%;
+    /*log in stop */ 
+}
+/*sign in*/
+.content {
+background-color: rgb(165, 112, 15);
+width: 300px;
+margin: auto;
+padding: 0% 3%;
+height: 500px;
+border-radius: 5%;
+/*sign in end*/
+}
+.login-box {
+    /* background-color: white; */
+    /* display: flex; */
+    /* align-items:end; */
+    /* padding: 0 30px; */
+    /* border-radius: 20px; */
+    /* width: 80px; */
+    /* box-sizing:content-box; */
+    /* box-shadow: 0 0 25px rgba(222, 226, 5); */
+
+}
+.input-box {
+    margin-top: 10px; 
+}
+
+/* .input-hen {
+    margin: 30px 20px; 
+} */
+
+.submit {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: rgb(131, 17, 207);
+}
+
